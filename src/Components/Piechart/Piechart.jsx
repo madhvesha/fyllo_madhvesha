@@ -2,7 +2,7 @@ import { PieChart, Pie, Cell, Tooltip } from "recharts"
 import "./Piechart.css"
 import { getPieData } from "../../utils.js"
 
-const COLORS = ["#0088FE", "#00C49F", "#FFBB28", "#FF8042", "#FF0000"]
+const COLORS = ["#fe0000ff", "#1aec03ff", "#0bbef0ff", "#110ed8ff", "#ed10cfff"]
 
 const RADIAN = Math.PI / 180
 const renderCustomizedLabel = ({

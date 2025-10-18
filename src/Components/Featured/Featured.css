@@ -7,19 +7,21 @@
 
 .featuredItem {
   display: flex;
-  width: 100%;
-  justify-content: space-between;
-
+  /* width: 95%; */
+  justify-content: space-evenly;
+  /* margin: 3px; */
 }
+
 
 .widgetsm{
   height: 500px;
-  width: 500px;
+  width: 400px;
 }
 
 .featuredpiechart{
   display: flex;
-  justify-content: space-around;
+  justify-content: space-evenly;
+  /* margin: 5px; */
   
 }
 

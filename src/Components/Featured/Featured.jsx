@@ -3,11 +3,12 @@ import "./Featured.css"
 import Chart from "../Chart/Chart"
 import Bigchart from "../Bigchart"
 import Piechart from "../Piechart"
+import TopRequiredFertilizers from "../TopRequiredFertilizers/TopRequiredFertilizers.jsx"
 
 function Featured() {
   return (
     <div className="featured">
-      
+
       <div className="featuredpiechart">
         <Piechart
           data={data}
@@ -20,11 +21,13 @@ function Featured() {
           dataKey="availability_in_mt_"
         />
       </div>
-      <Bigchart
-        data={data}
-        title="Product Availability and Requirements"
-        grid
-      />
+      <div className="bigchart">
+        <Bigchart
+          data={data}
+          title="Product Availability and Requirements"
+          grid
+        />
+      </div>
       <div className="featuredItem">
         <div className="widgetsm">
           <Chart
@@ -58,6 +61,11 @@ function Featured() {
             defaultValue={data[0]}
           />
         </div>
+      </div>
+      <div className="topfertilizer">
+        <TopRequiredFertilizers
+
+        />
       </div>
     </div>
   )

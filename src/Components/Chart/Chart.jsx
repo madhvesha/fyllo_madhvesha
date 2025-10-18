@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { getData,capitalizeWords } from "../../utils.js"
+import { getData, capitalizeWords } from "../../utils.js"
 import "./Chart.css"
 
 import {
@@ -44,9 +44,9 @@ function Chart({
           })}
         </select>
       </div>
-      <ResponsiveContainer width="100%" height="100%" aspect={2/1}>
+      <ResponsiveContainer width="100%" height="100%" aspect={2 / 1}>
         <BarChart
-          width={700}
+          width={500}
           height={300}
           data={a[view]}
           margin={{
